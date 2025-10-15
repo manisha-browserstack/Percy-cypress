@@ -1,0 +1,2 @@
+BUILD_ID=b73da49f97a6cc7eb8fdc8b443877cfa1c9625b7
+BUILD_URL=https://automate.browserstack.com/dashboard/v2/builds/b73da49f97a6cc7eb8fdc8b443877cfa1c9625b7
